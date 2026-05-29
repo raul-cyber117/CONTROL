@@ -1,0 +1,7 @@
+Options -Indexes
+
+# Bloquear acceso directo a directorios sensibles
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|database|models|controllers)/ - [F,L]
+</IfModule>

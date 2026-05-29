@@ -1,0 +1,16 @@
+html[data-bs-theme="dark"]{
+  --app-bg: #0b1220;
+  --card-shadow: 0 10px 25px rgba(0,0,0,.35);
+}
+
+html[data-bs-theme="dark"] body{
+  background: var(--app-bg);
+}
+
+html[data-bs-theme="dark"] .app-loader{
+  background: rgba(0,0,0,.55);
+}
+
+html[data-bs-theme="dark"] .avatar-placeholder{
+  background: rgba(255,255,255,.08);
+}
